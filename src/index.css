@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffffff 0%, #77797c 100%); 
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Estilo para las Tarjetas */
+.card-custom {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05); 
+  transition: transform 0.2s;
+  background: white;
+  overflow: hidden; 
+}
+
+/* Cabecera de las tarjetas */
+.card-header-custom {
+  background: linear-gradient(135deg, #d0ea66 0%, #f0af0a 100%); 
+  color: white;
+  font-weight: 600;
+  padding: 15px 20px;
+  border: none;
+}
+
+/* Botones */
+.btn-custom-primary {
+  background: linear-gradient(135deg, #15a00e 0%, #32f510 100%);
+  border: none;
+  color: white;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.btn-custom-primary:hover {
+  opacity: 0.9;
+  color: white;
+}
+
+.btn-custom-secondary {
+  background: linear-gradient(135deg, #b60c0c 0%, #ff0707 100%);
+  border: none;
+  color: white;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.btn-custom-secondary:hover {
+  opacity: 0.9;
+  color: white;
+}
+
+/* Tabla  */
+.table-custom thead th {
+  background-color: #f8f9fa;
+  color: #6c757d;
+  font-weight: 600;
+  border-bottom: 2px solid #e9ecef;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.table-custom tbody tr {
+  transition: background-color 0.2s;
+}
+
+.table-custom tbody tr:hover {
+  background-color: #f8f9fa; 
+}
